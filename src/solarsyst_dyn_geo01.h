@@ -1773,6 +1773,22 @@ public:
   }
 };
 
+class stringdub_index{ // Pairs a string and a double-precision value with an index
+                       // Intended to allow sorting of more complex vectors -- specifically
+                       // in find_duplinks03.cpp
+public:
+  string selem;
+  double delem;
+  long index;
+  stringdub_index(string selem, double delem, long index) :selem(selem), delem(delem), index(index) {}
+};
+
+class lowerstring_stringdub_index{
+public:
+  inline bool operator() (const stringdub_index& i1, const stringdub_index& i2) {
+    return(i1.selem < i2.selem || (i1.selem == i2.selem && i1.delem < i2.delem));
+  }
+};
 
 void make_ivec(long nx, vector <int> &ivec);
 void make_imat(int nx, int ny, vector <vector <int>> &imat);
