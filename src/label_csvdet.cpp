@@ -35,7 +35,7 @@
 #include "cmath"
 static void show_usage()
 {
-  cerr << "Usage: label_hldet -unlabeled unlabeled_file -colformat1 column_format_file1 -label labeling_file -colformat2 column_format_file2 -timeoff time_offset_in_seconds -matchrad match_in_arcsec -timescale day_to_deg_conversion -headerlines headerlines -usenearest usenearest -outfile outfile\n";
+  cerr << "Usage: label_csvdet -unlabeled unlabeled_file -colformat1 column_format_file1 -label labeling_file -colformat2 column_format_file2 -timeoff time_offset_in_seconds -matchrad match_in_arcsec -timescale day_to_deg_conversion -headerlines headerlines -usenearest usenearest -outfile outfile\n";
 }
 
 int main(int argc, char *argv[])
